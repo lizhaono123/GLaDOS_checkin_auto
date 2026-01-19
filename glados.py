@@ -61,7 +61,7 @@ if __name__ == '__main__':
             checkin_res = checkin.json()
             
             # 调试打印 (GitHub Actions 日志中可见)
-            # print(f"账号{index+1} 状态响应: {res}") 
+            print(f"账号{index+1} 状态响应: {res}") 
 
             if res.get('code') == 0:
                 time_str = str(res['data']['leftDays']).split('.')[0]
