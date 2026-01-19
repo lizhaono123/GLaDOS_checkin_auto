@@ -27,10 +27,10 @@ if __name__ == '__main__':
         # 如果没有提供足够的 auth token，就用空字符串填充，防止索引越界
         auth_tokens.extend([""] * (len(cookies) - len(auth_tokens)))
 
-    url = "https://glados.rocks/api/user/checkin"
-    url2 = "https://glados.rocks/api/user/status"
-    referer = 'https://glados.rocks/console/checkin'
-    origin = "https://glados.rocks"
+    url = "https://glados.cloud/api/user/checkin"
+    url2 = "https://glados.cloud/api/user/status"
+    referer = 'https://glados.cloud/console/checkin'
+    origin = "https://glados.cloud"
     # 更新 User-Agent 与你的 curl 保持一致，以防被反爬
     useragent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
     payload = {'token': 'glados.one'}
